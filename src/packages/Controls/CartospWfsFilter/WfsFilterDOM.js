@@ -294,6 +294,25 @@ var WfsFilterDOM = {
                             </div>
                         </div>
                     </fieldset>
+                    <fieldset class="fr-fieldset">
+                        <legend class="filter-title fr-fieldset__legend">Fiche accès libre</legend>
+                        <div class="fr-fieldset__element">
+                            <div class="fr-checkbox-group">
+                                <input value="Fiche accès libre disponible" name="filtersp-spacces" id="filtersp-Fiche accès libre disponible" type="checkbox">
+                                <label class="fr-label" for="filtersp-Fiche accès libre disponible">
+                                    Fiche accès libre disponible
+                                </label>
+                            </div>
+                        </div>
+                        <div class="fr-fieldset__element">
+                            <div class="fr-checkbox-group">
+                                <input value="Pas de fiche accès libre" name="filtersp-spacces" id="filtersp-Pas de fiche accès libre" type="checkbox">
+                                <label class="fr-label" for="filtersp-Pas de fiche accès libre">
+                                    Pas de fiche accès libre
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
                 </div>
                 <button id="sp-more-filter-btn" class="fr-btn fr-btn--tertiary fr-btn--sm margin-link fr-icon-arrow-down-s-line fr-btn--icon-right" name="spfilter-more" id="filtersp-more">Afficher plus de filtres</button>
             </div>
@@ -379,6 +398,13 @@ var WfsFilterDOM = {
         inputModa.forEach((input) => {
             input.addEventListener("click", (e) => {
                 this.onSelecFilterModaClick(e);
+            });
+        });
+
+        var inputFicheAcces = shadow.querySelectorAll("[name=filtersp-spacces]");
+        inputFicheAcces.forEach((input) => {
+            input.addEventListener("click", (e) => {
+                this.onSelecFilterFicheAccesClick(e);
             });
         });
 
